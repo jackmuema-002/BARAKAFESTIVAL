@@ -57,7 +57,7 @@ body {
 
 /* Header & Navigation */
 .site-header {
-  background-color: #22c55e;
+  background-color: #2563EB;
   padding: 16px 0;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
 }
@@ -71,7 +71,7 @@ body {
 .brand {
   font-size: 24px;
   font-weight: 800;
-  color: #0F172A;
+  color: #F8FAFC;
   text-decoration: none;
   letter-spacing: -0.5px;
 }
@@ -83,7 +83,7 @@ body {
 }
 
 .nav-links a {
-  color: #0F172A;
+  color: #F8FAFC;
   text-decoration: none;
   font-weight: 500;
 }
@@ -269,8 +269,8 @@ main {
 
 /* Call to Action Box */
 .cta-box {
-  background-color: #dcfce7;
-  border: 1px solid #86efac;
+  background-color: #3d69c9;
+  border: 1px solid #1277dc;
   border-radius: 16px;
   padding: 48px 24px;
   text-align: center;
@@ -282,10 +282,10 @@ main {
 }
 
 .cta-box p {
-  color: #334155;
+  color: #f8fafc;
   max-width: 540px;
   margin: 0 auto 24px;
-}
+  font-weight:500;
 
 .cta-actions {
   display: flex;
@@ -296,8 +296,8 @@ main {
 
 /* Footer */
 .site-footer {
-  background-color: #0F172A;
-  color: #94a3b8;
+  background-color: #213b77;
+  color: #F8FAFC;
   text-align: center;
   padding: 24px 0;
   font-size: 14px;

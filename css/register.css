@@ -1,4 +1,6 @@
-/* Global Reset & Base Styles */
+/* =========================================================
+   Global Reset & Base Styles
+   ========================================================= */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -10,8 +12,8 @@ body {
   display: flex;
   flex-direction: column;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  color: #0F172A;
-  background-color: #f8fafc;
+  color: #1E293B;
+  background-color: #F8FAFC;
   line-height: 1.6;
 }
 
@@ -22,7 +24,9 @@ body {
   padding: 0 24px;
 }
 
-/* Reusable Buttons */
+/* =========================================================
+   Reusable Buttons
+   ========================================================= */
 .btn {
   display: inline-block;
   padding: 10px 20px;
@@ -33,11 +37,12 @@ body {
   text-align: center;
   cursor: pointer;
   border: 2px solid transparent;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease,
+              border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-primary {
-  background-color: #0F172A;
+  background-color: #2563EB;
   color: #ffffff;
 }
 
@@ -52,9 +57,11 @@ body {
   margin-top: 10px;
 }
 
-/* Header & Navigation */
+/* =========================================================
+   Header & Navigation
+   ========================================================= */
 .site-header {
-  background-color: #22c55e;
+  background-color: #2563EB;
   padding: 16px 0;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
 }
@@ -68,9 +75,9 @@ body {
 .brand {
   font-size: 24px;
   font-weight: 800;
-  color: #0F172A;
+  color: #F8FAFC;
   text-decoration: none;
-  letter-spacing: -0.5px;
+  letter-spacing: 0.5px;
 }
 
 .brand span {
@@ -84,7 +91,8 @@ body {
 }
 
 .nav-links a {
-  color: #0F172A;
+  
+  color: #F8FAFC;
   text-decoration: none;
   font-weight: 500;
 }
@@ -100,15 +108,17 @@ body {
 }
 
 .nav-links a.btn-primary {
-  color: #ffffff;
+  color: #1E293B;
 }
 
 .nav-links a.btn-primary.active {
-  background-color: #1e293b;
-  box-shadow: 0 0 0 2px #ffffff;
+  background-color: #F8FAFC;;
+  box-shadow: 0 0 0 2px #F8FAFC;
 }
 
-/* Main Content Area (Centers Registration Card) */
+/* =========================================================
+   Main Content Area (Centers the Auth Card)
+   ========================================================= */
 main.container {
   flex: 1;
   display: flex;
@@ -118,7 +128,9 @@ main.container {
   padding-bottom: 48px;
 }
 
-/* Registration Card */
+/* =========================================================
+   Auth Card (Login & Register)
+   ========================================================= */
 .auth-wrapper {
   width: 100%;
   max-width: 460px;
@@ -138,11 +150,14 @@ main.container {
 
 .auth-wrapper .subtitle {
   font-size: 15px;
-  color: #64748b;
+  color: #1E293B;
   margin-bottom: 24px;
+  font-weight: 800;
 }
 
-/* Validation Alert Banner (#registerAlert) */
+/* =========================================================
+   Validation Alert Banner
+   ========================================================= */
 .alert {
   display: none;
   padding: 12px 14px;
@@ -166,24 +181,31 @@ main.container {
   border: 1px solid #bbf7d0;
 }
 
-/* Form Fields & Account Type Select */
+.alert a {
+  color: inherit;
+  font-weight: 700;
+}
+
+/* =========================================================
+   Form Fields
+   ========================================================= */
 .form-group {
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .form-group label {
   display: block;
   font-size: 14px;
-  font-weight: 600;
-  color: #1e293b;
+  font-weight: 800;
+  color: #0F172A;
   margin-bottom: 6px;
 }
 
 .form-group input,
 .form-group select {
   width: 100%;
-  padding: 11px 14px;
-  font-size: 15px;
+  padding: 10px 12px;
+  font-size: 13px;
   font-family: inherit;
   color: #0F172A;
   background-color: #ffffff;
@@ -199,20 +221,22 @@ main.container {
 
 .form-group input:focus,
 .form-group select:focus {
-  border-color: #22c55e;
-  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+  border-color: #4664a5;
+  box-shadow: 0 0 0 3px rgba(6, 57, 199, 0.945);
 }
 
-/* Bottom Redirect Link ("Already have an account? Log in") */
+/* =========================================================
+   Bottom Redirect Link ("Already have an account?")
+   ========================================================= */
 .auth-footer {
   margin-top: 22px;
   text-align: center;
   font-size: 14px;
-  color: #64748b;
+  color: #1da747;
 }
 
 .auth-footer a {
-  color: #16a34a;
+  color: #2563EB;
   font-weight: 600;
   text-decoration: none;
 }
@@ -221,16 +245,11 @@ main.container {
   text-decoration: underline;
 }
 
-/* Footer */
-.site-footer {
-  background-color: #0F172A;
-  color: #94a3b8;
-  text-align: center;
-  padding: 24px 0;
-  font-size: 14px;
-}
 
-/* Mobile Adjustments */
+
+/* =========================================================
+   Mobile Adjustments
+   ========================================================= */
 @media (max-width: 640px) {
   .nav-wrapper {
     flex-direction: column;

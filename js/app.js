@@ -10,10 +10,10 @@ const EVENTS = [
   },
   {
     id: 2,
-    title: "Live Acoustic Night",
+    title: "Mugithi Night",
     category: "Music",
     date: "Dec 18, 2026",
-    location: "Westlands",
+    location: "Chuka",
     price: "KES 1,000",
     image: "images/concert.jpg"
   },
@@ -33,7 +33,7 @@ const EVENTS = [
     date: "Jan 22, 2027",
     location: "Nairobi",
     price: "KES 3,000",
-    image: "images/tech-meetup.jpg"
+    image: "images/startup.jpg"
   },
   {
     id: 5,
@@ -42,16 +42,16 @@ const EVENTS = [
     date: "Feb 05, 2027",
     location: "Chuka",
     price: "Free",
-    image: "images/workshop.jpg"
+    image: "images/linux.jpg"
   },
   {
     id: 6,
-    title: "Jazz Under the Stars",
+    title: "Campus event",
     category: "Music",
     date: "Feb 14, 2027",
-    location: "Karen",
+    location: "chuka university",
     price: "KES 2,200",
-    image: "images/concert.jpg"
+    image: "images/festival.jpg"
   }
 ];
 

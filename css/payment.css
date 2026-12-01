@@ -24,7 +24,7 @@ body {
 
 /* Header & Navigation */
 .site-header {
-  background-color: #22c55e;
+  background-color: #2563EB;
   padding: 16px 0;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
 }
@@ -38,7 +38,7 @@ body {
 .brand {
   font-size: 24px;
   font-weight: 800;
-  color: #0F172A;
+  color: #F8FAFC;
   text-decoration: none;
   letter-spacing: -0.5px;
 }
@@ -54,9 +54,10 @@ body {
 }
 
 .nav-links a {
-  color: #0F172A;
+  color: #F8FAFC;
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 800;
+  FONT-SIZE:18PX;
 }
 
 .nav-links a:hover {
